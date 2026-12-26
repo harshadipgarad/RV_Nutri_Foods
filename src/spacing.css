@@ -1,0 +1,99 @@
+/* One spacing scale for tablet and mobile. Desktop (above 1080px) is not affected.
+   --gx: side gutter, --sy: section top/bottom space.
+   !important is needed where pages set spacing in inline styles. */
+@media (max-width:1080px) {
+  :root { --gx:24px; --sy:40px; }
+  html body .app .container:not(.product-section > .container) { padding-left:var(--gx)!important; padding-right:var(--gx)!important; }
+  html body .product-section > .container { padding-left:var(--gx)!important; padding-right:var(--gx)!important; }
+
+  /* Home */
+  html body .product-section { padding-top:var(--sy)!important; padding-bottom:var(--sy)!important; }
+  html body .product-section .section-header { margin-bottom:20px!important; }
+  html body .rv-drink { padding:var(--sy) var(--gx); }
+  html body .rv-why > div { padding:var(--sy) var(--gx); }
+  html body .rv-why ul { margin-bottom:20px; }
+  html body .commitment-section { padding:var(--sy) 0; }
+  html body .commitment-container { gap:16px; }
+  html body .commitment-sticky { padding:24px 20px; }
+  html body .commitment-right { gap:12px; padding:0; }
+  html body .commitment-card { padding:20px!important; gap:10px; }
+
+  /* Our Science */
+  html body .sci-hero { padding:calc(var(--rvn-h) + 24px) var(--gx) 24px; gap:16px; }
+  html body .sci h1 { margin:16px 0; }
+  html body .sci-copy p { margin-bottom:20px; }
+  html body .sci-story { padding:var(--sy) var(--gx); gap:20px; }
+  html body .sci-pillars { padding:8px var(--gx) var(--sy); gap:12px; }
+  html body .sci-pillars article { padding:20px; }
+  html body .sci-pillars h3 { margin:12px 0 4px; }
+
+  /* Our Story */
+  html body .about-rv { padding:32px var(--gx) var(--sy); gap:24px; }
+  html body .about-rv-copy { gap:16px; }
+  html body .story-values { padding:var(--sy) var(--gx); }
+  html body .story-turmeric { padding:var(--sy) var(--gx); gap:24px; }
+  html body .story-turmeric > div { gap:16px; }
+  html body .story-contact { padding:var(--sy) var(--gx); gap:24px; }
+
+  /* Shop and bundles */
+  html body .shop-page .rvs-wrap { padding:16px var(--gx) var(--sy); }
+  html body .page-hero-text { padding:24px var(--gx)!important; }
+  html body .shop-page > .product-section#shop-grid { padding:0 0 var(--sy)!important; }
+  html body .shop-page .product-section#shop-grid > .container { padding-top:16px!important; }
+  html body .shop-meta { margin-bottom:16px!important; }
+
+  /* Subscribe */
+  html body .subscribe-section, html body .subscribe-faq-section { padding:var(--sy) var(--gx)!important; }
+  html body .subscribe-section > .container, html body .subscribe-faq-section > .container { padding:0!important; }
+  html body .subscribe-section .mobile-stack { gap:20px!important; }
+  html body .subscribe-section .mobile-stack > div { padding-top:0!important; padding-bottom:0!important; }
+  html body .subscribe-page p.leading-relaxed { margin-bottom:20px!important; }
+  html body .subscribe-cta-card { padding:32px 20px!important; }
+
+  /* Blog */
+  html body .blog-hero { padding:32px var(--gx)!important; }
+  html body .blog-page > .container { padding-top:20px!important; }
+  html body .blog-grid-section { padding:20px var(--gx) var(--sy)!important; }
+  html body .blog-grid-section .container { padding:0!important; }
+  html body .blog-grid-section .mobile-stack { grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))!important; gap:16px!important; }
+  html body .blog-grid-section article > div:last-child { padding:20px!important; }
+
+  /* Legal, account, admin, checkout, order tracking, product page */
+  html body :is(.legal-page,.account-dashboard-page,.admin-dashboard-page,.checkout-page,.tracking-page,.pdp-page) { padding-top:calc(var(--rvn-h) + 16px)!important; min-height:0!important; }
+  html body :is(.legal-page,.account-dashboard-page,.admin-dashboard-page,.checkout-page,.tracking-page) { padding-bottom:var(--sy)!important; }
+  html body .app > .container[style] { padding-top:calc(var(--rvn-h) + 32px)!important; padding-bottom:var(--sy)!important; }
+  html body .legal-page .tablet-stack { margin-top:0!important; gap:16px!important; align-items:stretch!important; }
+  html body .legal-page .tablet-stack > * { box-sizing:border-box; width:100%!important; }
+  html body .legal-page .tablet-stack > div:last-child { padding:24px 20px!important; }
+  html body .account-dashboard-page .container > div:first-child { margin-bottom:24px!important; }
+  html body .account-dashboard-page .tablet-stack { gap:16px!important; align-items:stretch!important; }
+  html body .account-dashboard-page .tablet-stack > * { box-sizing:border-box; width:100%!important; }
+  html body .account-dashboard-page .tablet-stack > div > div { padding:20px!important; }
+  html body .admin-dashboard-page .container > div:first-child { flex-wrap:wrap; gap:12px; margin-bottom:24px!important; padding-bottom:16px!important; }
+  html body .checkout-page h1 { margin-bottom:20px!important; }
+  html body .pdp-page > .container:first-child { margin-bottom:12px!important; }
+  html body .pdp-page .pdp-top-section { gap:24px!important; margin-bottom:32px!important; }
+  html body .pdp-page > section.container:not(.pdp-top-section) { padding-top:32px!important; padding-bottom:32px!important; }
+  html body .pdp-page h2 { margin-bottom:20px!important; }
+  html body .pdp-page [style*="margin-bottom: 4rem"] { margin-bottom:24px!important; }
+  html body .pdp-page [style*="margin-bottom: 3rem"] { margin-bottom:20px!important; }
+  html body .pdp-page [style*="gap: 4rem"] { gap:24px!important; }
+
+  /* Learn */
+  html body .learn-split-text-area, html body .formulation-split-text-area { padding:var(--sy) var(--gx); }
+  html body .introducing-section, html body .faq-section { padding:var(--sy) 0; }
+  html body .founder-note-section { padding:var(--sy) 0; }
+  html body .founder-note-grid { gap:24px; }
+  html body .introducing-section :is(h2,p) { margin-bottom:16px; }
+  html body .introducing-section p:last-child { margin-bottom:0; }
+  html body .formulation-text-inner p { margin-bottom:24px; }
+  html body .faq-header { margin-bottom:16px; }
+}
+
+@media (max-width:600px) {
+  :root { --gx:16px; --sy:32px; }
+  html body .story-values { padding:var(--sy) var(--gx); }
+  html body .sci-valley { height:340px; }
+  html body .shop-page:not(.rvs) .product-info { padding:16px!important; gap:6px; }
+  html body .shop-page:not(.rvs) .product-info :is(.product-name,.product-subtitle) { min-height:0!important; }
+}

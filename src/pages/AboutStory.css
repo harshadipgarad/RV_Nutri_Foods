@@ -1,0 +1,51 @@
+.story { --g:#15341F; background:#FFFBF2; color:var(--g); padding-top:var(--rvn-h); }
+body .story :is(h1,h2,h3,p,label) { color:var(--g); margin:0; }
+body .story h2 { font-size:clamp(2rem,3.4vw,3rem); }
+body .story p { font-size:1.1rem; line-height:1.75; }
+.about-rv { display:grid; grid-template-columns:5fr 6fr; align-items:center; gap:clamp(2rem,5vw,5.5rem); max-width:1360px; margin:0 auto; padding:clamp(3rem,7vw,6rem) clamp(1.25rem,4vw,3.5rem); }
+.about-rv-copy { display:flex; flex-direction:column; align-items:flex-start; gap:1.75rem; }
+.about-rv-label { display:flex; align-items:center; gap:.8rem; font:700 .8rem var(--font-main); letter-spacing:.18em; color:#8A6420; }
+.about-rv-label::before { content:''; width:40px; height:2px; background:#C9A04C; }
+body .story .about-rv h1 { font-size:clamp(2.6rem,4.6vw,4.5rem); line-height:1.12; text-wrap:balance; }
+body .story .about-rv p { color:#3F4441; line-height:1.85; max-width:35rem; }
+.about-rv figure { margin:0; }
+.about-rv img { display:block; width:100%; aspect-ratio:5/4.6; object-fit:cover; border-radius:28px; box-shadow:0 35px 70px -30px rgba(21,52,31,.45); }
+.story-values { scroll-margin-top:var(--rvn-h); }
+.story-actions { display:flex; flex-wrap:wrap; gap:.9rem; }
+body .story .story-btn { display:inline-block; padding:1rem 2rem; border:1px solid var(--g); border-radius:999px; background:var(--g); color:#FFFBF2; font:600 .95rem var(--font-main); text-decoration:none; cursor:pointer; transition:background .3s; }
+body .story .story-btn:hover { background:#0B2414; }
+body .story .story-btn.ghost { background:transparent; color:var(--g); }
+body .story .story-btn.ghost:hover { background:#F1EBDA; }
+.story-values { background:#F4EFE0; padding:5rem clamp(1.25rem,5vw,5rem); text-align:center; }
+.story-values > div { display:grid; grid-template-columns:repeat(4,1fr); max-width:1200px; margin:3rem auto 0; }
+.story-values article { padding:.5rem 1.75rem; }
+.story-values article + article { border-left:1px solid rgba(21,52,31,.18); }
+.story-values svg { color:#A87C2A; }
+body .story .story-values h3 { font-size:1.5rem; margin:1rem 0 .5rem; }
+body .story .story-values p { font-size:1rem; }
+.story-turmeric { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:clamp(2rem,6vw,6rem); max-width:1180px; margin:0 auto; padding:6rem clamp(1.25rem,4vw,3rem); }
+.story-turmeric img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:999px 999px 20px 20px; }
+.story-turmeric > div { display:flex; flex-direction:column; align-items:flex-start; gap:1.5rem; }
+.story-contact { display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem,6vw,6rem); max-width:1180px; margin:0 auto; padding:5rem clamp(1.25rem,4vw,3rem) 6rem; border-top:1px solid rgba(21,52,31,.15); }
+.story-contact > div p { margin-top:1rem; max-width:24rem; }
+.story-contact form { display:grid; gap:1.1rem; justify-items:start; }
+body .story .story-contact label { display:grid; gap:.4rem; width:100%; font-weight:600; font-size:.9rem; }
+.story-contact :is(input,textarea) { width:100%; box-sizing:border-box; padding:.85rem 1rem; border:1px solid rgba(21,52,31,.3); border-radius:10px; background:#fff; color:var(--g); font:400 1rem var(--font-main); }
+@media (max-width:900px) {
+  .story-turmeric, .story-contact { grid-template-columns:1fr; }
+  body .story .about-rv h1 { font-size:2.4rem !important; }
+  .about-rv { grid-template-columns:1fr; }
+  .about-rv img { aspect-ratio:4/3; border-radius:20px; }
+      .story-values > div { grid-template-columns:1fr 1fr; gap:2.5rem 0; }
+  .story-values article + article { border-left:0; }
+}
+
+/* phones only: compact "What we care about" */
+@media (max-width:600px) {
+  .story-values { padding:2.25rem 24px 2rem; }
+  .story-values > div { grid-template-columns:repeat(2,minmax(0,1fr)); gap:30px 16px; margin-top:1.5rem; }
+  .story-values article { display:grid; grid-row:span 3; grid-template-rows:subgrid; row-gap:8px; justify-items:center; align-content:start; padding:0; }
+  .story-values svg { display:block; }
+  body .story .story-values h3 { margin:0; line-height:1.25; }
+  body .story .story-values p { line-height:1.5; }
+}

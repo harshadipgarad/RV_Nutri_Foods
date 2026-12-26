@@ -1,0 +1,25 @@
+.subscribe-section {
+  padding: 8rem 2rem;
+}
+.subscribe-faq-section {
+  padding: 10rem 2rem;
+}
+.subscribe-cta-card {
+  padding: 6rem 4rem;
+}
+
+@media (max-width: 768px) {
+  .subscribe-section {
+    padding: 4rem 1.25rem;
+  }
+  .subscribe-faq-section {
+    padding: 4rem 1.25rem;
+  }
+  .subscribe-cta-card {
+    padding: 3rem 1.5rem;
+    border-radius: 20px !important;
+  }
+  .hero-eyebrow {
+    font-size: 12px !important;
+  }
+}

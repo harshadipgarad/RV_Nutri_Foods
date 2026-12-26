@@ -1,0 +1,32 @@
+/* About page: The RV NutriFoods Promise */
+.pms { background:linear-gradient(180deg,#fff,#F7F6F0); color:#292D28; overflow:hidden; padding:clamp(4rem,7vw,7rem) clamp(1.25rem,4vw,3rem); }
+.pms-inner { display:grid; grid-template-columns:1fr 1.1fr; gap:clamp(2rem,5vw,5rem); align-items:center; max-width:1280px; margin:0 auto; }
+.pms-visual { position:relative; align-self:stretch; min-height:620px; background:radial-gradient(circle at 50% 40%,#fff 45%,#F3F0E7); border-radius:32px; box-shadow:0 40px 70px -30px rgba(18,61,39,.3); overflow:hidden; }
+.pms-scope { position:absolute; left:50%; bottom:13%; height:76%; max-width:85%; object-fit:contain; transform:translateX(-50%); filter:drop-shadow(0 22px 18px rgba(18,61,39,.18)); }
+.pms-disc { position:absolute; object-fit:cover; border-radius:50%; aspect-ratio:1; border:7px solid #fff; box-shadow:0 18px 36px rgba(18,61,39,.24); }
+.pms-disc-a { width:36%; left:5%; bottom:5%; object-position:70% 50%; }
+.pms-disc-b { width:27%; right:6%; bottom:9%; }
+.pms-molecule { position:absolute; color:#B99A54; opacity:.45; }
+.pms-molecule-a { width:46%; left:-3%; top:2%; }
+.pms-molecule-b { width:36%; right:-5%; top:38%; transform:rotate(30deg); }
+.pms-leaf { position:absolute; right:4%; top:3%; width:24%; color:#78966B; opacity:.7; transform:rotate(14deg); }
+.pms-eyebrow { display:inline-block; font:700 12px/1.4 var(--font-main); letter-spacing:.2em; text-transform:uppercase; color:#8A6420; border-bottom:2px solid #E5B84B; padding-bottom:.6rem; }
+body .pms h2 { margin:1.25rem 0; font-size:clamp(2.4rem,4.2vw,3.8rem); color:#123D27; line-height:1.05; }
+body .pms h2 strong { display:block; font-weight:700; font-size:clamp(6rem,12vw,10.5rem); line-height:.95; letter-spacing:-.04em; font-variant-numeric:lining-nums; }
+body .pms h2 span { display:block; color:#8A6420; }
+.pms-copy > div > p { font-size:1.1rem; line-height:1.7; max-width:36rem; margin:0; }
+.pms-cards { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-top:2.25rem; }
+.pms-cards article { background:#fff; border:1px solid rgba(18,61,39,.1); border-radius:18px; padding:1.5rem; box-shadow:0 14px 30px -18px rgba(18,61,39,.25); }
+.pms-cards svg { color:#A87C22; }
+body .pms-cards h3 { font-size:1.35rem; color:#123D27; margin:.8rem 0 .4rem; line-height:1.2; }
+.pms-cards p { margin:0; font-size:.95rem; line-height:1.55; }
+@media (max-width:960px) {
+  .pms-inner { grid-template-columns:1fr; }
+  .pms-copy { text-align:center; }
+  .pms-copy > div > p { margin-inline:auto; }
+  .pms-visual { order:2; min-height:520px; width:100%; max-width:560px; margin:0 auto; }
+}
+@media (max-width:540px) {
+  .pms-cards { grid-template-columns:1fr; }
+  .pms-visual { min-height:420px; }
+}
